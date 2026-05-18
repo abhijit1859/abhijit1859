@@ -40,11 +40,13 @@ clean system design, and late-night debugging.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,ts,nodejs,nestjs,nextjs,react,tailwind,postgres,mongodb,redis,prisma,docker,kafka,jenkins,aws,linux,git,github&theme=dark"/>
+<img align="center" src="https://skillicons.dev/icons?i=go,ts,nodejs,nestjs,nextjs,react,tailwind,postgres,mongodb,redis,prisma,docker,kafka,jenkins,aws,linux,git,github&theme=dark"/>
 
 </div>
 
 <br>
+
+
 
 ```txt
 backend      → golang • node.js • nestjs • kafka • rabbitmq • bullmq
